@@ -1,0 +1,98 @@
+[
+  {
+    "toyId": 1,
+    "toyName": "Lego Classic Bricks",
+    "sellerName": "Toys R Us Local",
+    "sellerEmail": "contact@toysruslocal.com",
+    "price": 49.99,
+    "rating": 4.7,
+    "availableQuantity": 75,
+    "description": "A timeless set of colorful Lego bricks that encourages creativity and problem-solving. Kids can build anything they imagine, from houses to vehicles.",
+    "pictureURL": "https://www.lego.com/cdn/cs/set/assets/blt00ad934876d9a7f3/11002_alt1.jpg",
+    "subCategory": "Building Blocks"
+  },
+  {
+    "toyId": 2,
+    "toyName": "Hot Wheels Speed Track",
+    "sellerName": "Speedy Toys",
+    "sellerEmail": "info@speedytoys.com",
+    "price": 34.99,
+    "rating": 4.5,
+    "availableQuantity": 50,
+    "description": "A fun racing track set for Hot Wheels lovers. Includes 2 cars and multiple loops for high-speed fun.",
+    "pictureURL": "https://www.mynavyexchange.com/products/images/large/14354067_000.jpg",
+    "subCategory": "Vehicles"
+  },
+  {
+    "toyId": 3,
+    "toyName": "Barbie Dreamhouse",
+    "sellerName": "Pink World Toys",
+    "sellerEmail": "support@pinkworldtoys.com",
+    "price": 119.99,
+    "rating": 4.8,
+    "availableQuantity": 20,
+    "description": "The ultimate Barbie Dreamhouse with furniture, elevator, and accessories for endless role-play adventures.",
+    "pictureURL": "https://ca-times.brightspotcdn.com/dims4/default/f0672e6/2147483647/strip/true/crop/2000x2000+0+0/resize/1200x1200!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fe4%2Fb1%2F8cb3c0f847e893c7d3accb3a3f2c%2Fhmx10-c-23-0003.jpg",
+    "subCategory": "Dolls"
+  },
+  {
+    "toyId": 4,
+    "toyName": "Remote Control Truck",
+    "sellerName": "Racing Zone",
+    "sellerEmail": "sales@racingzone.com",
+    "price": 59.99,
+    "rating": 4.6,
+    "availableQuantity": 40,
+    "description": "Powerful remote control truck with durable tires for both indoor and outdoor fun.",
+    "pictureURL": "https://image.made-in-china.com/202f0j00FuMqNsorLhpl/Flytec-New-Fy-16101-1-16-RC-Car-with-LED-Headlights-4WD-38km-H-High-Speed-Remote-Control-Vehicles-off-Road-RC-Monster-Truck-for-Kids.jpg",
+    "subCategory": "Remote Control Toys"
+  },
+  {
+    "toyId": 5,
+    "toyName": "Play-Doh Color Pack",
+    "sellerName": "Creative Kids Hub",
+    "sellerEmail": "hello@creativekidshub.com",
+    "price": 19.99,
+    "rating": 4.4,
+    "availableQuantity": 100,
+    "description": "A pack of 10 colorful Play-Doh cans to spark your child’s creativity with molding fun.",
+    "pictureURL": "https://toykingdom.co.za/cdn/shop/files/HB-F7368-1.jpg?v=1727065046",
+    "subCategory": "Arts & Crafts"
+  },
+  {
+    "toyId": 6,
+    "toyName": "Nerf Elite Blaster",
+    "sellerName": "Action Zone",
+    "sellerEmail": "contact@actionzone.com",
+    "price": 44.99,
+    "rating": 4.3,
+    "availableQuantity": 60,
+    "description": "Exciting Nerf blaster with 12 foam darts. Great for safe indoor and outdoor battles.",
+    "pictureURL": "https://cdn.fynd.com/v2/falling-surf-7c8bb8/fyprod/wrkr/products/pictures/item/free/original/000000000491064093/QebkFvj91v-491064093.jpg",
+    "subCategory": "Action Toys"
+  },
+  {
+    "toyId": 7,
+    "toyName": "Teddy Bear Plush",
+    "sellerName": "SoftToy World",
+    "sellerEmail": "care@softtoyworld.com",
+    "price": 24.99,
+    "rating": 4.9,
+    "availableQuantity": 120,
+    "description": "A soft and cuddly teddy bear made from premium materials. Perfect gift for all ages.",
+    "pictureURL": "https://image.floranext.com/instances/mutigergarden_com/catalog/product/l/i/little_bear_all_643476f66c244.jpg.webp?h=700&w=700&r=255&g=255&b=255",
+    "subCategory": "Stuffed Animals"
+  },
+  {
+    "toyId": 8,
+    "toyName": "Wooden Train Set",
+    "sellerName": "EcoPlay Store",
+    "sellerEmail": "eco@ecoplaystore.com",
+    "price": 39.99,
+    "rating": 4.6,
+    "availableQuantity": 35,
+    "description": "Classic wooden train set with magnetic cars and track pieces. Promotes fine motor skills and creativity.",
+    "pictureURL": "https://mentari.toys/cdn/shop/products/gold-mine-train-set-mt7705-561297.jpg?v=1702456090",
+    "subCategory": "Educational Toys"
+  }
+]

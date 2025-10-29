@@ -1,0 +1,50 @@
+[
+  {
+    "toyId": 1,
+    "toyName": "Kids Kitchen Playset",
+    "sellerName": "Little Chef Toys",
+    "sellerEmail": "info@littlecheftoys.com",
+    "price": 54.99,
+    "rating": 4.8,
+    "availableQuantity": 45,
+    "description": "Mini kitchen playset with utensils, stove, and pretend food. Encourages imaginative role-play and cooking fun for kids.",
+    "pictureURL": "https://mix.co.uk/media/catalog/product/cache/277c1945ece987f2fb53a931a72d08f1/e/k/ek8pgy5w71-0.jpeg",
+    "subCategory": "Pretend Play"
+  },
+  {
+    "toyId": 2,
+    "toyName": "Magnetic Drawing Board",
+    "sellerName": "EduFun Store",
+    "sellerEmail": "support@edufun.com",
+    "price": 29.99,
+    "rating": 4.5,
+    "availableQuantity": 80,
+    "description": "Mess-free magnetic drawing board that helps kids learn to draw and write while having fun. Includes magnetic pen and stamps.",
+    "pictureURL": "https://kuviyal.in/cdn/shop/files/41b1fQW_dzL_1.jpg?v=1715698818",
+    "subCategory": "Educational Toys"
+  },
+  {
+    "toyId": 3,
+    "toyName": "Baby Musical Piano Mat",
+    "sellerName": "TinyTunes Toys",
+    "sellerEmail": "hello@tinytunes.com",
+    "price": 37.99,
+    "rating": 4.7,
+    "availableQuantity": 55,
+    "description": "Interactive piano mat that plays sounds when kids step on it. Teaches rhythm, coordination, and encourages active play.",
+    "pictureURL": "https://m.media-amazon.com/images/I/71YzWEVlFQL.jpg",
+    "subCategory": "Musical Toys"
+  },
+  {
+    "toyId": 4,
+    "toyName": "Dinosaur Adventure Set",
+    "sellerName": "Jurassic Fun Zone",
+    "sellerEmail": "sales@jurassicfunzone.com",
+    "price": 42.99,
+    "rating": 4.6,
+    "availableQuantity": 70,
+    "description": "Adventure playset with realistic dinosaur figures, trees, and landscape props. Perfect for dino-loving kids to explore their imagination.",
+    "pictureURL": "https://www.playmackay.com.au/cdn/shop/files/bri36094_1200x.jpg?v=1722913354",
+    "subCategory": "Animal & Dinosaur Toys"
+  }
+]
